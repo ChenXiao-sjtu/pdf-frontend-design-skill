@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF 前端原型设计"
+  short_description: "根据 PDF 需求文档生成前端原型 HTML"
+  default_prompt: "读取这些 PDF 需求文档，理解产品、用户、流程和约束，然后生成一个基于源需求、有设计质量的前端原型 HTML。"
